@@ -56,7 +56,7 @@ window.PROFILE = {
       "authors": "Shixuan Zhou, Yi Xiang, Hainan Zhang, Yijia Qiu, Yukuan Ma, Han Huang",
       "year": 2027,
       "type": "conference",
-      "venue": "ICSE 2027 · Research Track · Accepted",
+      "venue": "ICSE 2027 · Research Track · Accepted · CCF A (2026)",
       "booktitle": "49th IEEE/ACM International Conference on Software Engineering",
       "correspondingAuthors": [
         "Yi Xiang"
@@ -70,7 +70,7 @@ window.PROFILE = {
       "year": 2026,
       "type": "journal",
       "journal": "IEEE Transactions on Software Engineering",
-      "venue": "IEEE Transactions on Software Engineering",
+      "venue": "IEEE Transactions on Software Engineering · CCF A (2026) · CAS Zone 1 (2025) · JCR Q1 (2026)",
       "doi": "https://doi.org/10.1109/TSE.2026.3726792",
       "bibtex": "@article{wang2026heterogeneous,\n  title={Heterogeneous-Prior Bayesian Inference for Fault Localization in Software Product Lines},\n  author={Wang, Haining and Xiang, Yi and Zhou, Shixuan and Huang, Han},\n  journal={IEEE Transactions on Software Engineering},\n  year={2026},\n  doi={10.1109/TSE.2026.3726792}\n}"
     },
@@ -84,7 +84,7 @@ window.PROFILE = {
       "journal": "Swarm and Evolutionary Computation",
       "volume": "98",
       "pages": "102118",
-      "venue": "Swarm and Evolutionary Computation · Vol. 98, Article 102118",
+      "venue": "Swarm and Evolutionary Computation · Vol. 98, Article 102118 · CAS Zone 2 (2025) · JCR Q1 (2026)",
       "doi": "https://doi.org/10.1016/j.swevo.2025.102118",
       "bibtex": "@article{kang2025dualmetric,\n  title={Dual-metric guided multi-strategy hybrid optimization for feature selection on high-dimensional medical data},\n  author={Kang, Yan and Zheng, Dongsheng and Wang, Haining and Peng, Yue and Zhou, Shixuan},\n  journal={Swarm and Evolutionary Computation},\n  year={2025},\n  volume={98},\n  pages={102118},\n  doi={10.1016/j.swevo.2025.102118}\n}"
     },
@@ -94,7 +94,7 @@ window.PROFILE = {
       "authors": "Shixuan Zhou, Yi Xiang, Haoxiang Qin, Haining Wang, Yukuan Ma, Han Huang",
       "year": 2026,
       "type": "conference",
-      "venue": "IJCAI 2026 · pp. 5422–5430",
+      "venue": "IJCAI 2026 · pp. 5422–5430 · CCF A (2026)",
       "booktitle": "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence",
       "pages": "5422--5430",
       "pdf": "https://www.ijcai.org/proceedings/2026/0604.pdf",
@@ -111,7 +111,7 @@ window.PROFILE = {
       "type": "conference",
       "doi": "https://doi.org/10.1109/icst69053.2026.00074",
       "key": "zhang202600074",
-      "venue": "ICST 2026 · UAV Testing Track · pp. 517–518",
+      "venue": "ICST 2026 · UAV Testing Track · pp. 517–518 · Host conference: CCF C (2026; tool paper not rated)",
       "bibtex": "@inproceedings{zhang202600074,\n  title={TLQD at the ICST 2026 Tool Competition – UAV Testing Track},\n  author={Zhang, Hainan and Zhou, Shixuan and Qin, Haoxiang and Xiang, Yi},\n  booktitle={2026 IEEE International Conference on Software Testing, Verification and Validation (ICST)},\n  pages={517-518},\n  year={2026},\n  doi={10.1109/icst69053.2026.00074}\n}",
       "titleZh": "TLQD：ICST 2026 工具竞赛无人机测试赛道"
     },
@@ -121,7 +121,7 @@ window.PROFILE = {
       "authors": "Shixuan Zhou, Yi Xiang, Han Huang, Pei Huang, Chaoda Peng, Xiaowei Yang, Peng Song",
       "year": 2025,
       "type": "journal",
-      "venue": "Neural Networks · Vol. 189, Article 107512",
+      "venue": "Neural Networks · Vol. 189, Article 107512 · CCF B (2026) · CAS Zone 2 (2025) · JCR Q1 (2026)",
       "journal": "Neural Networks",
       "volume": "189",
       "pages": "107512",
@@ -143,7 +143,7 @@ window.PROFILE = {
       "type": "journal",
       "doi": "https://doi.org/10.1016/j.ins.2024.121532",
       "key": "zhou2025121532",
-      "venue": "Information Sciences · Vol. 690, Article 121532",
+      "venue": "Information Sciences · Vol. 690, Article 121532 · CCF B (2026) · CAS Zone 2 (2025) · JCR Q1 (2026)",
       "bibtex": "@article{zhou2025121532,\n  title={Enhanced tensor based embedding anchor learning for multi-view clustering},\n  author={Yang, Beihua and Song, Peng and Cheng, Yuanbo and Zhou, Shixuan and Liu, Zhaowei},\n  journal={Information Sciences},\n  volume={690},\n  pages={121532},\n  year={2025},\n  doi={10.1016/j.ins.2024.121532}\n}",
       "titleZh": "面向多视图聚类的增强张量嵌入锚点学习",
       "correspondingAuthors": [
@@ -160,7 +160,7 @@ window.PROFILE = {
       "type": "journal",
       "doi": "https://doi.org/10.1016/j.engappai.2024.109507",
       "key": "zhou2025109507",
-      "venue": "Engineering Applications of Artificial Intelligence · Vol. 139, Article 109507",
+      "venue": "Engineering Applications of Artificial Intelligence · Vol. 139, Article 109507 · CCF C (2026) · CAS Zone 1 (2025) · JCR Q1 (2026)",
       "bibtex": "@article{zhou2025109507,\n  title={High-order correlation preserved multi-view unsupervised feature selection},\n  author={Duan, Meng and Song, Peng and Zhou, Shixuan and Cheng, Yuanbo and Mu, Jinshuai and Zheng, Wenming},\n  journal={Engineering Applications of Artificial Intelligence},\n  volume={139},\n  pages={109507},\n  year={2025},\n  doi={10.1016/j.engappai.2024.109507}\n}",
       "titleZh": "保持高阶相关性的多视图无监督特征选择",
       "correspondingAuthors": [
@@ -177,7 +177,7 @@ window.PROFILE = {
       "type": "journal",
       "doi": "https://doi.org/10.1016/j.knosys.2024.112902",
       "key": "zhou2025112902",
-      "venue": "Knowledge-Based Systems · Vol. 309, Article 112902",
+      "venue": "Knowledge-Based Systems · Vol. 309, Article 112902 · CCF C (2026) · CAS Zone 1 (2025) · JCR Q1 (2026)",
       "bibtex": "@article{zhou2025112902,\n  title={Low-rank tensor based smooth representation learning for multi-view unsupervised feature selection},\n  author={Wang, Changjia and Song, Peng and Duan, Meng and Zhou, Shixuan and Cheng, Yuanbo},\n  journal={Knowledge-Based Systems},\n  volume={309},\n  pages={112902},\n  year={2025},\n  doi={10.1016/j.knosys.2024.112902}\n}",
       "titleZh": "基于低秩张量平滑表示学习的多视图无监督特征选择",
       "correspondingAuthors": [
@@ -194,7 +194,7 @@ window.PROFILE = {
       "type": "journal",
       "doi": "https://doi.org/10.1016/j.ins.2024.121276",
       "key": "zhou2024121276",
-      "venue": "Information Sciences · Vol. 682, Article 121276",
+      "venue": "Information Sciences · Vol. 682, Article 121276 · CCF B (2026) · CAS Zone 2 (2025) · JCR Q1 (2026)",
       "bibtex": "@article{zhou2024121276,\n  title={Clean affinity matrix induced hyper-Laplacian regularization for unsupervised multi-view feature selection},\n  author={Song, Peng and Zhou, Shixuan and Mu, Jinshuai and Duan, Meng and Yu, Yanwei and Zheng, Wenming},\n  journal={Information Sciences},\n  volume={682},\n  pages={121276},\n  year={2024},\n  doi={10.1016/j.ins.2024.121276}\n}",
       "titleZh": "基于纯净亲和矩阵诱导超拉普拉斯正则化的无监督多视图特征选择",
       "correspondingAuthors": [
@@ -211,7 +211,7 @@ window.PROFILE = {
       "type": "journal",
       "doi": "https://doi.org/10.1016/j.dsp.2024.104668",
       "key": "zhou2024104668",
-      "venue": "Digital Signal Processing · Vol. 154, Article 104668",
+      "venue": "Digital Signal Processing · Vol. 154, Article 104668 · CAS Zone 3 (2025) · JCR Q2 (2026)",
       "bibtex": "@article{zhou2024104668,\n  title={Consensus and discriminative non-negative matrix factorization for multi-view unsupervised feature selection},\n  author={Duan, Meng and Song, Peng and Zhou, Shixuan and Mu, Jinshuai and Liu, Zhaowei},\n  journal={Digital Signal Processing},\n  volume={154},\n  pages={104668},\n  year={2024},\n  doi={10.1016/j.dsp.2024.104668}\n}",
       "titleZh": "基于一致性与判别性非负矩阵分解的多视图无监督特征选择",
       "correspondingAuthors": [
@@ -228,7 +228,7 @@ window.PROFILE = {
       "type": "journal",
       "doi": "https://doi.org/10.1016/j.neucom.2023.127119",
       "key": "zhou2024127119",
-      "venue": "Neurocomputing · Vol. 569, Article 127119",
+      "venue": "Neurocomputing · Vol. 569, Article 127119 · CCF C (2026) · CAS Zone 2 (2025) · JCR Q1 (2026)",
       "bibtex": "@article{zhou2024127119,\n  title={Consistency–exclusivity guided unsupervised multi-view feature selection},\n  author={Zhou, Shixuan and Song, Peng},\n  journal={Neurocomputing},\n  volume={569},\n  pages={127119},\n  year={2024},\n  doi={10.1016/j.neucom.2023.127119}\n}",
       "titleZh": "一致性与排他性引导的无监督多视图特征选择",
       "correspondingAuthors": [
@@ -241,7 +241,7 @@ window.PROFILE = {
       "authors": "Shixuan Zhou, Peng Song, Yanwei Yu, Wenming Zheng",
       "year": 2023,
       "type": "journal",
-      "venue": "Knowledge-Based Systems · Vol. 272, Article 110601",
+      "venue": "Knowledge-Based Systems · Vol. 272, Article 110601 · CCF C (2026) · CAS Zone 1 (2025) · JCR Q1 (2026)",
       "journal": "Knowledge-Based Systems",
       "volume": "272",
       "pages": "110601",
@@ -263,7 +263,7 @@ window.PROFILE = {
       "type": "journal",
       "doi": "https://doi.org/10.1016/j.eswa.2022.119468",
       "key": "zhou2023119468",
-      "venue": "Expert Systems with Applications · Vol. 216, Article 119468",
+      "venue": "Expert Systems with Applications · Vol. 216, Article 119468 · CCF C (2026) · CAS Zone 1 (2025) · JCR Q1 (2026)",
       "bibtex": "@article{zhou2023119468,\n  title={Soft-label guided non-negative matrix factorization for unsupervised feature selection},\n  author={Zhou, Shixuan and Song, Peng and Song, Zihao and Ji, Liang},\n  journal={Expert Systems with Applications},\n  volume={216},\n  pages={119468},\n  year={2023},\n  doi={10.1016/j.eswa.2022.119468}\n}",
       "titleZh": "软标签引导的无监督特征选择非负矩阵分解",
       "correspondingAuthors": [
