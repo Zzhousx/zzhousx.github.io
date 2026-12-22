@@ -15,6 +15,11 @@ window.PROFILE = {
   "intro": "I am with the School of Software Engineering at South China University of Technology. My research interests include automated driving testing and test optimization, feature selection, and pattern recognition.",
   "news": [
     {
+      "date": "2026.12",
+      "text": "One paper accepted to the Research Track of ICSE 2027.",
+      "textZh": "一篇论文被 ICSE 2027 主会研究论文赛道录用。"
+    },
+    {
       "date": "2026.10",
       "text": "Third Prize at the GOSIM Shenzhen 2026 Agentic Software Factory Hackathon (Team Captain).",
       "textZh": "带队获 GOSIM Shenzhen 2026 智能体软件工厂黑客松三等奖（队长）。"
@@ -44,6 +49,19 @@ window.PROFILE = {
     }
   ],
   "publications": [
+    {
+      "key": "zhou2027structural",
+      "title": "Structural Failure Mode Coverage in ADS Test Prioritization via Volumetric Diversity",
+      "titleZh": "基于体积多样性的自动驾驶系统测试优先级排序：面向结构失效模式覆盖",
+      "authors": "Shixuan Zhou, Yi Xiang, Hainan Zhang, Yijia Qiu, Yukuan Ma, Han Huang",
+      "year": 2027,
+      "type": "conference",
+      "venue": "ICSE 2027 · Research Track · Accepted",
+      "booktitle": "49th IEEE/ACM International Conference on Software Engineering",
+      "correspondingAuthors": [
+        "Yi Xiang"
+      ]
+    },
     {
       "key": "wang2026heterogeneous",
       "title": "Heterogeneous-Prior Bayesian Inference for Fault Localization in Software Product Lines",
@@ -255,13 +273,13 @@ window.PROFILE = {
   ],
   "education": [],
   "service": [],
-  "updated": "October 2026",
+  "updated": "December 2026",
   "nameZh": "周士璇",
   "roleZh": "软件学院",
   "affiliationZh": "华南理工大学",
   "locationZh": "中国 · 广州",
   "introZh": "我目前在华南理工大学软件学院开展研究，研究兴趣包括自动驾驶测试与测试优化、特征选择和模式识别。",
-  "updatedZh": "2026年10月",
+  "updatedZh": "2026年12月",
   "awards": [
     {
       "date": "2026.10",
